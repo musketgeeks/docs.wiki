@@ -29,7 +29,6 @@ The "traditional" way it's run the project using your terminal, opening 2 termin
 3. if you have the containers you only need to run (for each folder):
    - **On Backend <small>(`backend/`)</small>:**
      - `yarn start:dev`(using **Yarn**);
-     - `npm run start:dev` (using **NPM**).
    - **On Frontend <small>(`frontend/`)</small>:**
      - `yarn dev` (using **Yarn**);
-     - `npm run dev` (using **NPM**).
+
