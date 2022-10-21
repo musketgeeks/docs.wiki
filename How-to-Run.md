@@ -24,7 +24,6 @@ The "traditional" way it's run the project using your terminal, opening 2 termin
 
 2. Now you need instal all the dependencies, for that run on project root folder the command:
     - `yarn`: if you use **Yarn**;
-    - `npm i`/`npm install`: if you use **NPM**
 
 3. if you have the containers you only need to run (for each folder):
    - **On Backend <small>(`backend/`)</small>:**
